@@ -1,0 +1,47 @@
+{
+  "name": "Neighbourhood Model School",
+  "nameUr": "نیبرہُڈ ماڈل سکول",
+  "campus": "Skardu Campus",
+  "year": "2025–26",
+  "houses": ["Shah-e-Hamadan", "Karakoram", "Indus", "Baltistan"],
+  "subjects": [
+    { "id": "sub_eng", "name": "English", "nameUr": "انگریزی", "color": "#4f6bff" },
+    { "id": "sub_urdu", "name": "Urdu", "nameUr": "اردو", "color": "#22c55e" },
+    { "id": "sub_math", "name": "Mathematics", "nameUr": "ریاضی", "color": "#ff9f43" },
+    { "id": "sub_sci", "name": "Science", "nameUr": "سائنس", "color": "#8b5cf6" }
+  ],
+  "classes": [
+    { "id": "c1", "name": "Grade 4 — Blue", "grade": 4, "section": "Blue", "teacherId": "u_t1", "room": "R-101" },
+    { "id": "c2", "name": "Grade 4 — Red", "grade": 4, "section": "Red", "teacherId": "u_t2", "room": "R-102" }
+  ],
+  "timetable": {
+    "c1": [
+      { "day": "Mon", "periods": [
+        { "p": 1, "subjectId": "sub_math", "teacherId": "u_t1" },
+        { "p": 2, "subjectId": "sub_eng", "teacherId": "u_t1" },
+        { "p": 3, "subjectId": "sub_urdu", "teacherId": "u_t1" },
+        { "p": 4, "subjectId": "sub_sci", "teacherId": "u_t1" },
+        { "p": 5, "subjectId": "sub_eng", "teacherId": "u_t1" },
+        { "p": 6, "subjectId": "sub_math", "teacherId": "u_t1" }
+      ]},
+      { "day": "Tue", "periods": [
+        { "p": 1, "subjectId": "sub_urdu", "teacherId": "u_t1" },
+        { "p": 2, "subjectId": "sub_math", "teacherId": "u_t1" },
+        { "p": 3, "subjectId": "sub_eng", "teacherId": "u_t1" },
+        { "p": 4, "subjectId": "sub_sci", "teacherId": "u_t1" },
+        { "p": 5, "subjectId": "sub_math", "teacherId": "u_t1" },
+        { "p": 6, "subjectId": "sub_urdu", "teacherId": "u_t1" }
+      ]}
+    ],
+    "c2": [
+      { "day": "Mon", "periods": [
+        { "p": 1, "subjectId": "sub_eng", "teacherId": "u_t2" },
+        { "p": 2, "subjectId": "sub_math", "teacherId": "u_t2" },
+        { "p": 3, "subjectId": "sub_urdu", "teacherId": "u_t2" },
+        { "p": 4, "subjectId": "sub_sci", "teacherId": "u_t2" },
+        { "p": 5, "subjectId": "sub_math", "teacherId": "u_t2" },
+        { "p": 6, "subjectId": "sub_eng", "teacherId": "u_t2" }
+      ]}
+    ]
+  }
+}

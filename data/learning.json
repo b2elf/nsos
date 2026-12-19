@@ -1,0 +1,19 @@
+{
+  "tools": [
+    { "id": "tool_urdu", "name": "Urdu Word Garden", "nameUr": "اردو لفظ باغ", "subjectId": "sub_urdu", "emoji": "🌿", "color": "#22c55e", "desc": "Match letters, build words, grow your garden." },
+    { "id": "tool_arabic", "name": "Arabic Letter Playground", "nameUr": "عربی حروف", "subjectId": "sub_urdu", "emoji": "🔤", "color": "#00c2a8", "desc": "Join letters and discover their shapes." },
+    { "id": "tool_math", "name": "Number Chef", "nameUr": "نمبر شیف", "subjectId": "sub_math", "emoji": "🍳", "color": "#ff9f43", "desc": "Cook up sums in the quick-fire kitchen." },
+    { "id": "tool_eng", "name": "Story Speaker", "nameUr": "کہانی گو", "subjectId": "sub_eng", "emoji": "🗣️", "color": "#4f6bff", "desc": "Read aloud, answer, and get instant feedback." },
+    { "id": "tool_art", "name": "Craft Corner", "nameUr": "دستکاری کونا", "subjectId": "sub_art", "emoji": "🎨", "color": "#ff5fa2", "desc": "Colour, pattern, and make something new." }
+  ],
+  "toolProgress": [
+    { "id": "tp1", "studentId": "s1", "toolId": "tool_math", "activity": "Level 2", "score": 8, "max": 10, "at": "2025-12-14" }
+  ],
+  "homeLearning": [
+    { "id": "hl1", "classId": "c1", "by": "u_t1", "title": "Urdu Word Garden — 30 min", "toolId": "tool_urdu", "reading": "The Clever Crow (story)", "durationMin": 45, "due": "2025-12-20", "instructions": "Open the tool, complete 3 word-matches, then read the story together.", "status": "assigned" },
+    { "id": "hl2", "classId": "c2", "by": "u_t2", "title": "English Story Speaker", "toolId": "tool_eng", "reading": "My favourite season", "durationMin": 45, "due": "2025-12-21", "instructions": "Read the passage aloud, answer 2 questions.", "status": "assigned" }
+  ],
+  "hlCompletions": [
+    { "id": "hlc1", "sessionId": "hl1", "studentId": "s2", "parentId": "g2", "completedAt": "2025-12-15", "minutes": 42, "parentNote": "Read well, needed help with two words.", "tags": ["focused", "needed-help"] }
+  ]
+}

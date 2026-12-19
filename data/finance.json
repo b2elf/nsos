@@ -1,0 +1,14 @@
+{
+  "invoices": [
+    { "id": "inv1", "studentId": "s1", "term": "Term 1", "amount": 8000, "paid": 8000, "status": "paid", "due": "2025-09-15" },
+    { "id": "inv2", "studentId": "s1", "term": "Term 2", "amount": 8000, "paid": 0, "status": "unpaid", "due": "2026-02-15" },
+    { "id": "inv3", "studentId": "s2", "term": "Term 1", "amount": 8000, "paid": 8000, "status": "paid", "due": "2025-09-15" },
+    { "id": "inv4", "studentId": "s2", "term": "Term 2", "amount": 8000, "paid": 4000, "status": "partial", "due": "2026-02-15" },
+    { "id": "inv5", "studentId": "s5", "term": "Term 1", "amount": 8000, "paid": 8000, "status": "paid", "due": "2025-09-15" },
+    { "id": "inv6", "studentId": "s5", "term": "Term 2", "amount": 8000, "paid": 0, "status": "unpaid", "due": "2026-02-15" }
+  ],
+  "ledger": [
+    { "id": "lg1", "date": "2025-11-15", "studentId": "s1", "type": "payment", "amount": 8000, "note": "Term 1 — bank transfer", "by": "u_admin" },
+    { "id": "lg2", "date": "2025-11-20", "studentId": "s2", "type": "discount", "amount": 1000, "note": "Sibling concession", "by": "u_admin" }
+  ]
+}

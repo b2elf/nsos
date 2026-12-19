@@ -1,0 +1,18 @@
+{
+  "season": "December 2025",
+  "competitions": [
+    { "id": "cp1", "title": "Winter Art Challenge", "type": "Art", "emoji": "🎨", "closes": "2025-12-25", "desc": "Draw or paint a winter scene from Gilgit-Baltistan.", "entries": [
+      { "studentId": "s1", "title": "Snow on Karakoram", "at": "2025-12-14" },
+      { "studentId": "s5", "title": "Winter morning", "at": "2025-12-15" }
+    ]},
+    { "id": "cp2", "title": "Paper Lantern Craft", "type": "Craft", "emoji": "🏮", "closes": "2025-12-28", "desc": "Make a lantern from paper and recycled material.", "entries": [
+      { "studentId": "s3", "title": "Blue lantern", "at": "2025-12-13" }
+    ]}
+  ],
+  "points": { "s1": 12, "s2": 8, "s5": 10, "s3": 9, "s6": 7 },
+  "badges": [
+    { "id": "b1", "name": "Curious Mind", "emoji": "🔍", "to": "s1" },
+    { "id": "b2", "name": "Kind Helper", "emoji": "💛", "to": "s2" },
+    { "id": "b3", "name": "Art Star", "emoji": "🌟", "to": "s5" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NSOS — Neighbourhood School Operating System",
+  "short_name": "NSOS",
+  "description": "One school. Every child. Whole learning.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6ff",
+  "theme_color": "#4f6bff",
+  "lang": "en",
+  "icons": [
+    { "src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

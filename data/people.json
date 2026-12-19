@@ -1,0 +1,17 @@
+[
+  { "id": "u_admin", "role": "principal", "name": "Zarina Begum", "nameUr": "زرینہ بیگم", "email": "zarina@nsos.demo", "emoji": "👩‍🏫", "title": "Principal", "phone": "+92 300 0000001" },
+  { "id": "u_t1", "role": "teacher", "name": "Ayesha Khan", "nameUr": "عائشہ خان", "email": "ayesha@nsos.demo", "emoji": "👩‍🏫", "title": "Class Teacher — Gr 4 Blue", "subjects": ["sub_math"] },
+  { "id": "u_t2", "role": "teacher", "name": "Bilal Ahmed", "nameUr": "بلال احمد", "email": "bilal@nsos.demo", "emoji": "👨‍🏫", "title": "Class Teacher — Gr 4 Red", "subjects": ["sub_eng"] },
+  { "id": "g1", "role": "parent", "name": "Tariq Mahmood", "nameUr": "طارق محمود", "email": "g1@nsos.demo", "emoji": "👨", "title": "Guardian", "phone": "+92 300 0000002" },
+  { "id": "g2", "role": "parent", "name": "Nasreen Akhtar", "nameUr": "نسرین اختر", "email": "g2@nsos.demo", "emoji": "👩", "title": "Guardian", "phone": "+92 300 0000003" },
+  { "id": "g3", "role": "parent", "name": "Ghulam Abbas", "nameUr": "غلام عباس", "email": "g3@nsos.demo", "emoji": "👨", "title": "Guardian", "phone": "+92 300 0000004" },
+  { "id": "g4", "role": "parent", "name": "Rubina Kausar", "nameUr": "روبینہ کوثر", "email": "g4@nsos.demo", "emoji": "👩", "title": "Guardian", "phone": "+92 300 0000005" },
+  { "id": "s1", "role": "student", "name": "Ali Raza", "nameUr": "علی رضا", "email": "s1@nsos.demo", "emoji": "🧒", "classId": "c1", "guardianIds": ["g1"], "house": "Karakoram", "dob": "2015-04-12", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s2", "role": "student", "name": "Fatima Noor", "nameUr": "فاطمہ نور", "email": "s2@nsos.demo", "emoji": "🧒", "classId": "c1", "guardianIds": ["g2"], "house": "Indus", "dob": "2015-06-03", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s3", "role": "student", "name": "Hassan Abbas", "nameUr": "حسن عباس", "email": "s3@nsos.demo", "emoji": "🧒", "classId": "c1", "guardianIds": ["g3"], "house": "Baltistan", "dob": "2015-01-22", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s4", "role": "student", "name": "Zainab Bibi", "nameUr": "زینب بی بی", "email": "s4@nsos.demo", "emoji": "🧒", "classId": "c1", "guardianIds": ["g4"], "house": "Shah-e-Hamadan", "dob": "2015-09-18", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s5", "role": "student", "name": "Muhammad Usman", "nameUr": "محمد عثمان", "email": "s5@nsos.demo", "emoji": "🧒", "classId": "c2", "guardianIds": ["g1"], "house": "Karakoram", "dob": "2015-03-30", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s6", "role": "student", "name": "Ayesha Siddiqa", "nameUr": "عائشہ صدیقہ", "email": "s6@nsos.demo", "emoji": "🧒", "classId": "c2", "guardianIds": ["g2"], "house": "Indus", "dob": "2015-07-14", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s7", "role": "student", "name": "Hamza Iqbal", "nameUr": "حمزہ اقبال", "email": "s7@nsos.demo", "emoji": "🧒", "classId": "c2", "guardianIds": ["g3"], "house": "Baltistan", "dob": "2015-11-05", "admissionDate": "2023-08-15", "status": "active" },
+  { "id": "s8", "role": "student", "name": "Maryam Zahra", "nameUr": "مریم زہرہ", "email": "s8@nsos.demo", "emoji": "🧒", "classId": "c2", "guardianIds": ["g4"], "house": "Shah-e-Hamadan", "dob": "2015-02-27", "admissionDate": "2023-08-15", "status": "active" }
+]

@@ -1,0 +1,19 @@
+{
+  "counselling": [
+    { "id": "cs1", "studentId": "s1", "by": "u_t1", "date": "2025-12-10", "title": "Check-in", "note": "Talked about settling into class. Positive.", "restricted": true },
+    { "id": "cs2", "studentId": "s5", "by": "u_t2", "date": "2025-12-13", "title": "Follow-up", "note": "Needs quiet space during exams.", "restricted": true }
+  ],
+  "ptmNotes": [
+    { "id": "ptm1", "studentId": "s1", "by": "u_t1", "date": "2025-12-08", "note": "Parent asked about maths confidence. Agreed on 10 min daily practice.", "restricted": true }
+  ],
+  "consents": [
+    { "studentId": "s1", "photoUse": true, "allianceShare": true, "ariaResearch": true, "updatedAt": "2025-12-01" },
+    { "studentId": "s2", "photoUse": true, "allianceShare": false, "ariaResearch": true, "updatedAt": "2025-12-01" },
+    { "studentId": "s3", "photoUse": true, "allianceShare": true, "ariaResearch": true, "updatedAt": "2025-12-01" },
+    { "studentId": "s4", "photoUse": false, "allianceShare": false, "ariaResearch": false, "updatedAt": "2025-12-01" },
+    { "studentId": "s5", "photoUse": true, "allianceShare": true, "ariaResearch": true, "updatedAt": "2025-12-01" },
+    { "studentId": "s6", "photoUse": true, "allianceShare": false, "ariaResearch": true, "updatedAt": "2025-12-01" },
+    { "studentId": "s7", "photoUse": true, "allianceShare": true, "ariaResearch": true, "updatedAt": "2025-12-01" },
+    { "studentId": "s8", "photoUse": true, "allianceShare": true, "ariaResearch": false, "updatedAt": "2025-12-01" }
+  ]
+}

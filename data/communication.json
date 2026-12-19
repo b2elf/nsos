@@ -1,0 +1,12 @@
+{
+  "announcements": [
+    { "id": "an1", "title": "Winter break schedule", "body": "School will close from 22 Dec to 2 Jan. Home learning sessions continue.", "by": "u_admin", "at": "2025-12-14", "audience": "all" },
+    { "id": "an2", "title": "coCurri Dost: December challenges open", "body": "Art, Craft and Recitation challenges are now open. Submit by the due date.", "by": "u_admin", "at": "2025-12-15", "audience": "all" }
+  ],
+  "threads": [
+    { "id": "th1", "between": ["g1", "u_t1"], "messages": [
+      { "id": "m1", "from": "g1", "at": "2025-12-12", "text": "Assalam-o-Alaikum, Ali is enjoying the Urdu tool." },
+      { "id": "m2", "from": "u_t1", "at": "2025-12-12", "text": "Walaikum Assalam. Great to hear — please try 10 minutes daily." }
+    ]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "library": {
+    "books": [
+      { "id": "bk1", "title": "The Clever Crow", "titleUr": "چالاک کوّا", "author": "Folk Tale", "category": "Story", "copies": 3 },
+      { "id": "bk2", "title": "Urdu Qaida", "titleUr": "اردو قاعدہ", "author": "Textbook Board", "category": "Textbook", "copies": 20 },
+      { "id": "bk3", "title": "Allama Iqbal — Poems for Children", "titleUr": "بچوں کے لیے اقبال", "author": "Allama Iqbal", "category": "Poetry", "copies": 5 }
+    ],
+    "issues": [
+      { "id": "is1", "bookId": "bk1", "studentId": "s1", "issuedAt": "2025-12-10", "due": "2025-12-20", "returnedAt": null },
+      { "id": "is2", "bookId": "bk3", "studentId": "s2", "issuedAt": "2025-12-05", "due": "2025-12-15", "returnedAt": "2025-12-14" }
+    ]
+  },
+  "transport": {
+    "routes": [
+      { "id": "rt1", "name": "Skardu Central", "vehicle": "JX-1234", "driver": "Ghulam Rasool", "stops": ["Chowk", "Old Bazaar", "School"] },
+      { "id": "rt2", "name": "Shigar Road", "vehicle": "JX-5678", "driver": "Muhammad Jan", "stops": ["Bridge", "Village", "School"] }
+    ]
+  },
+  "health": {
+    "visits": [
+      { "id": "hv1", "date": "2025-12-10", "studentId": "s3", "complaint": "Headache", "outcome": "Rested and returned to class" },
+      { "id": "hv2", "date": "2025-12-14", "studentId": "s7", "complaint": "Stomach ache", "outcome": "Sent home" }
+    ]
+  },
+  "events": [
+    { "id": "ev1", "date": "2025-12-20", "title": "Winter Art Challenge — submission day", "audience": "Students", "venue": "Art room" },
+    { "id": "ev2", "date": "2026-01-05", "title": "Parent–Teacher Meeting", "audience": "Parents", "venue": "Classrooms" },
+    { "id": "ev3", "date": "2026-01-12", "title": "Sports Day", "audience": "All", "venue": "Ground" }
+  ]
+}

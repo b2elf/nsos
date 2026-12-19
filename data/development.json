@@ -1,0 +1,20 @@
+{
+  "observations": [
+    { "id": "ob1", "studentId": "s1", "by": "u_t1", "date": "2025-12-12", "text": "Explained a fraction problem to a classmate.", "tag": "Collaboration" },
+    { "id": "ob2", "studentId": "s1", "by": "u_t1", "date": "2025-12-15", "text": "Great curiosity during the plant lesson.", "tag": "Curiosity" },
+    { "id": "ob3", "studentId": "s5", "by": "u_t2", "date": "2025-12-13", "text": "Read a full paragraph aloud confidently.", "tag": "Reading" }
+  ],
+  "portfolio": [
+    { "id": "pf1", "studentId": "s1", "title": "Snow on Karakoram — drawing", "type": "Art", "emoji": "🎨", "date": "2025-12-14" },
+    { "id": "pf2", "studentId": "s1", "title": "Multiplication tricks poster", "type": "Math", "emoji": "✖️", "date": "2025-12-09" }
+  ],
+  "achievements": [
+    { "id": "ach1", "studentId": "s1", "title": "Curious Mind badge", "emoji": "🔍", "date": "2025-12-12" }
+  ],
+  "competencies": [
+    { "studentId": "s1", "name": "Reading fluency", "level": 3 },
+    { "studentId": "s1", "name": "Number sense", "level": 4 },
+    { "studentId": "s1", "name": "Collaboration", "level": 4 },
+    { "studentId": "s5", "name": "Reading fluency", "level": 2 }
+  ]
+}

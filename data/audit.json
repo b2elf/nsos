@@ -1,0 +1,5 @@
+[
+  { "id": "au1", "at": "2025-12-01", "actor": "u_admin", "action": "seed", "detail": "Demo data initialised" },
+  { "id": "au2", "at": "2025-12-12", "actor": "u_t1", "action": "observation.add", "detail": "Observation added for s1" },
+  { "id": "au3", "at": "2025-12-15", "actor": "g2", "action": "homelearning.complete", "detail": "Home learning completed for s2" }
+]
